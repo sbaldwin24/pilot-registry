@@ -1,0 +1,12 @@
+{
+  "name": "@pilot-registry/scss",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "sass src/index.scss ../dist/index.css --style compressed --source-map",
+    "watch": "sass --watch src/index.scss:../dist/index.css --style expanded --source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.91.0"
+  }
+}

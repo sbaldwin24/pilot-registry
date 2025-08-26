@@ -1,0 +1,131 @@
+@use 'variables.scss' as *;
+@use 'sass:color';
+@use 'sass:map';
+@use 'sass:list';
+
+/** Screen reader only mixin */
+@mixin sr-only() {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/** Media query mixins */
+@mixin media-up($breakpoint-name) {
+  $breakpoint-value: map.get($breakpoints, $breakpoint-name);
+
+  @if $breakpoint-value {
+    @media (min-width: $breakpoint-value) {
+      @content;
+    }
+  } @else {
+    @warn "Unknown breakpoint: #{$breakpoint-name}";
+  }
+}
+
+@mixin media-down($breakpoint-name) {
+  $breakpoint-value: map.get($breakpoints, $breakpoint-name);
+
+  @if $breakpoint-value {
+    @media (width <= calc($breakpoint-value - 1px)) {
+      @content;
+    }
+  } @else {
+    @warn "Unknown breakpoint: #{$breakpoint-name}";
+  }
+}
+
+/** Flexbox mixins */
+@mixin flex-center() {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+@mixin flex-between() {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+/** Button mixins */
+@mixin button-base() {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  padding: 0;
+  text-decoration: none;
+}
+
+@mixin button-variant($bg, $color) {
+  background-color: $bg;
+  color: $color;
+}
+
+/** Card shadow mixin */
+@mixin card-shadow($level: base) {
+  @if $level == sm {
+    box-shadow: $shadow-sm;
+  } @else if $level == base {
+    box-shadow: $shadow-base;
+  } @else if $level == md {
+    box-shadow: $shadow-md;
+  } @else if $level == lg {
+    box-shadow: $shadow-lg;
+  } @else if $level == xl {
+    box-shadow: $shadow-xl;
+  } @else if $level == 2xl {
+    box-shadow: $shadow-2xl;
+  }
+}
+
+/** Transition mixin */
+@mixin transition($properties...) {
+  $transitions: ();
+
+  @each $property in $properties {
+    $transitions: list.append($transitions, $property $transition-base, comma);
+  }
+
+  transition: $transitions;
+}
+
+/** Text truncate mixin */
+@mixin text-truncate() {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/** Optimize scrolling mixin */
+@mixin optimize-scrolling() {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+
+  @media (prefers-reduced-motion: reduce) {
+    scroll-behavior: auto;
+  }
+}
+
+/** High contrast mixin */
+@mixin high-contrast() {
+  @media (prefers-contrast: high) {
+    @content;
+  }
+}
+
+/** Reduced motion mixin */
+@mixin reduced-motion() {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}

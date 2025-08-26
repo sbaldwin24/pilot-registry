@@ -1,0 +1,40 @@
+{
+  "extends": "./tsconfig.settings.json",
+  "compilerOptions": {
+    "noEmit": true,
+    /** Language && libs */
+    "target": "ES2022",
+
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+
+    /** Modules && resolution for Node + ESM/CJS */
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "allowArbitraryExtensions": false,
+
+    /** Strictness && correctness */
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noImplicitThis": true,
+    "useDefineForClassFields": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": false,
+    "noFallthroughCasesInSwitch": true,
+    /** Hygiene */
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+
+    /** Ambient/types */
+    "baseUrl": "/client/src",
+    /** Newline style */
+    "newLine": "lf"
+  },
+  /** Future proofing */
+  "include": ["src/**/*.ts", "../webpack/webpack.config.ts"],
+  "exclude": ["dist", "build", "coverage", "node_modules", "eslint.config.*"]
+}

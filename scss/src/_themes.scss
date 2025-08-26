@@ -1,0 +1,191 @@
+/* stylelint-disable selector-class-pattern */
+@use 'variables.scss' as *;
+
+/**
+ * Theme selectors (no CSS custom properties; Sass variables only)
+ * Apply concrete overrides under theme classes.
+ */
+
+/** Dark theme overrides */
+.theme-dark {
+  body,
+  &:not(.header-content) {
+    background-color: oklch(24.79% 0.0058 271.2);
+    color: oklch(93.1% 0 0);
+  }
+
+  main {
+    flex: 1 0;
+    min-height: 100vh;
+    outline: none;
+    width: 100%;
+  }
+
+  header {
+    &::before {
+      background: $header-bg-dark;
+      content: '';
+      inset: 0;
+      opacity: 0.95;
+      position: absolute;
+      z-index: -1;
+    }
+  }
+
+  .search-form {
+    background-color: oklch(43.31% 0.0097 253.9);
+    border-color: $color-gray-300;
+
+    &__icon {
+      color: oklch(93.04% 0.003 106.45 / 60%);
+    }
+
+    &__input {
+      background-color: transparent;
+      color: oklch(93.1% 0 0);
+
+      &::placeholder {
+        color: oklch(93.04% 0.003 106.45 / 55%);
+      }
+    }
+
+    &__clear {
+      color: oklch(93.04% 0.003 106.45 / 60%);
+
+      &:hover {
+        background-color: $color-gray-700;
+        color: $color-gray-100;
+      }
+    }
+  }
+
+  /** Search dropdown/results */
+  .search-form__dropdown {
+    background-color: oklch(43.31% 0.0097 253.9);
+    border: 1px solid $color-secondary-light;
+    border-radius: 0 0 0.75rem 0.75rem;
+    border-top: none;
+  }
+
+  .search-form__results {
+    &::-webkit-scrollbar-track {
+      background-color: $color-gray-800;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: $color-gray-600;
+    }
+  }
+
+  .search-form__result {
+    border-color: $color-transparent;
+
+    &:hover {
+      background-color: oklch(from $color-primary l c h / 8%);
+      border-color: oklch(from $color-primary l c h / 24%);
+    }
+
+    &--selected {
+      background-color: oklch(from $color-primary l c h / 14%);
+      border-color: $color-primary;
+      box-shadow: 0 2px 8px oklch(from $color-primary l c h / 24%);
+    }
+
+    &__name {
+      color: $color-gray-100;
+    }
+
+    &__callsign {
+      color: $color-secondary-light;
+    }
+  }
+
+  .search-overlay {
+    background: oklch(from $bg-glass-dark l c h / 60%);
+  }
+
+  /** Card component */
+  .pilot-card {
+    background-color: $color-gray-800;
+    color: $color-gray-100;
+  }
+
+  .pilot-card__header {
+    border-bottom-color: $color-gray-700;
+  }
+
+  .pilot-card__footer {
+    border-top-color: $color-gray-700;
+  }
+
+  .pilot-card__detail-row {
+    background-color: oklch(from $color-gray-800 l c h / 50%);
+    border-color: oklch(from $color-gray-700 l c h / 30%);
+
+    &:hover {
+      background-color: oklch(from $color-primary l c h / 10%);
+      border-color: oklch(from $color-primary l c h / 24%);
+    }
+  }
+
+  .pilot-card__detail-label {
+    color: $color-gray-400;
+  }
+
+  .pilot-card__detail-value {
+    color: $color-gray-100;
+  }
+
+  .pilot-card__squadron-name {
+    color: $color-primary-light;
+  }
+
+  .pilot-card__squadron-motto {
+    color: $color-gray-400;
+  }
+
+  .error-message {
+    background-color: $color-error-dark;
+  }
+
+  /** Performance dashboard */
+  .performance-dashboard {
+    background-color: $color-gray-800;
+    border-color: $color-gray-700;
+    color: $color-white;
+  }
+
+  .dashboard-header {
+    background: linear-gradient(135deg, $color-gray-800, $color-gray-900);
+    color: $color-white;
+  }
+
+  .metric {
+    border-bottom-color: $color-gray-700;
+
+    .metric-label {
+      color: $color-white;
+    }
+
+    .metric-value {
+      color: $color-white;
+    }
+  }
+
+  .dashboard-actions button {
+    background-color: $color-gray-600;
+    color: $color-white;
+
+    &:hover {
+      background-color: $color-gray-600;
+    }
+
+    &.btn-refresh-stats {
+      background-color: $color-primary;
+
+      &:hover {
+        background-color: $color-primary-dark;
+      }
+    }
+  }
+}

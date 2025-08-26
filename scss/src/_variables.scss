@@ -1,0 +1,252 @@
+/* stylelint-disable scss/dollar-variable-colon-space-after */
+
+/** Primary Colors */
+$color-primary: oklch(55% 0.15 250);
+$color-primary-dark: oklch(45% 0.15 250);
+$color-primary-light: oklch(65% 0.15 250);
+
+/** Secondary Colors */
+$color-secondary: oklch(60% 0.12 200);
+$color-secondary-dark: oklch(50% 0.12 200);
+$color-secondary-light: oklch(70% 0.12 200);
+
+/** Accent Colors */
+$color-accent: oklch(60% 0.15 280);
+$color-accent-dark: oklch(50% 0.15 280);
+$color-accent-light: oklch(70% 0.15 280);
+
+/** Neutral Colors */
+$color-white: oklch(100% 0 0);
+$color-black: oklch(0% 0 0);
+$color-transparent: oklch(0% 0 0 / 0%);
+$color-gray-50: oklch(98% 0.005 250);
+$color-gray-100: oklch(96% 0.005 250);
+$color-gray-200: oklch(90% 0.005 250);
+$color-gray-300: oklch(80% 0.005 250);
+$color-gray-400: oklch(65% 0.005 250);
+$color-gray-500: oklch(50% 0.005 250);
+$color-gray-600: oklch(35% 0.005 250);
+$color-gray-700: oklch(25% 0.005 250);
+$color-gray-800: oklch(15% 0.005 250);
+$color-gray-900: oklch(8% 0.005 250);
+
+/** Success Colors */
+$color-success: oklch(55% 0.15 159);
+$color-success-dark: oklch(40% 0.13 159);
+$color-success-light: oklch(65% 0.15 159);
+
+/** Warning Colors */
+$color-warning: oklch(75% 0.15 85);
+$color-warning-dark: oklch(44.97% 0.092 87.17);
+$color-warning-light: oklch(85% 0.15 85);
+
+/** Error Colors */
+$color-error: oklch(35% 0.15 25);
+$color-error-dark: oklch(25% 0.15 25);
+$color-error-light: oklch(45% 0.15 25);
+
+/** Info Colors */
+$color-info: oklch(55% 0.15 210);
+$color-info-dark: oklch(45% 0.15 210);
+$color-info-light: oklch(65% 0.15 210);
+
+/** Background colors */
+$bg-primary: $color-gray-50;
+$bg-secondary: $color-white;
+$bg-card: $color-white;
+$bg-header: linear-gradient(
+  135deg,
+  $color-primary 0%,
+  $color-primary-dark 50%,
+  $color-primary-light 100%
+);
+$bg-overlay: oklch(8% 0.005 250 / 80%);
+$bg-prefers-contrast: oklch(0% 0 0 / 90%);
+$bg-glass: oklch(100% 0 0 / 10%);
+$bg-glass-dark: oklch(15% 0.005 250 / 10%);
+
+/** Text colors */
+$text-primary: $color-gray-800;
+$text-secondary: $color-gray-600;
+$text-muted: $color-gray-500;
+$text-inverse: $color-white;
+
+/** Header colors */
+$header-bg: oklch(24.79% 0.0058 271.2);
+$header-bg-dark: oklch(15% 0.005 250);
+$header-bg-dark: oklch(28.38% 0.0047 248);
+$header-bg-light: oklch(35% 0.005 250);
+
+/** Header text colors */
+$header-text: oklch(93.1% 0 0);
+$header-text-dark: oklch(93.1% 0 0);
+$header-text-light: oklch(93.1% 0 0);
+
+/** Font families */
+$font-family-primary:
+  -apple-system, 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue',
+  'Arial', sans-serif;
+$font-family-mono:
+  'JetBrains Mono', 'SF Mono', 'monaco', 'Cascadia Code', 'Roboto Mono',
+  'Consolas', 'Courier New', monospace;
+
+/** Font sizes */
+$font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+$font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+$font-size-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+$font-size-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);
+$font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+$font-size-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+$font-size-3xl: clamp(1.875rem, 1.6rem + 1.375vw, 2.5rem);
+$font-size-4xl: clamp(2.25rem, 1.9rem + 1.75vw, 3rem);
+
+/** Font weights */
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+/** Line heights */
+$line-height-tight: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.625;
+$line-height-loose: 2;
+
+/** Spacing */
+$space-0: 0;
+$space-1: clamp(0.25rem, 0.2rem + 0.25vw, 0.375rem);
+$space-2: clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem);
+$space-3: clamp(0.75rem, 0.6rem + 0.75vw, 1rem);
+$space-4: clamp(1rem, 0.8rem + 1vw, 1.25rem);
+$space-5: clamp(1.25rem, 1rem + 1.25vw, 1.5rem);
+$space-6: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+$space-8: clamp(2rem, 1.6rem + 2vw, 2.5rem);
+$space-10: clamp(2.5rem, 2rem + 2.5vw, 3rem);
+$space-12: clamp(3rem, 2.4rem + 3vw, 4rem);
+$space-16: clamp(4rem, 3.2rem + 4vw, 5rem);
+$space-20: clamp(5rem, 4rem + 5vw, 6rem);
+
+/** Radius */
+$radius-none: 0;
+$radius-sm: clamp(0.125rem, 0.1rem + 0.125vw, 0.25rem);
+$radius-base: clamp(0.25rem, 0.2rem + 0.25vw, 0.375rem);
+$radius-md: clamp(0.375rem, 0.3rem + 0.375vw, 0.5rem);
+$radius-lg: clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem);
+$radius-xl: clamp(0.75rem, 0.6rem + 0.75vw, 1rem);
+$radius-2xl: clamp(1rem, 0.8rem + 1vw, 1.5rem);
+$radius-3xl: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+$radius-full: 9999px;
+
+/** Box shadows */
+$shadow-sm: 0 1px 2px 0 oklch(0% 0 0 / 5%);
+$shadow-base:
+  0 1px 3px 0 oklch(0% 0 0 / 10%),
+  0 1px 2px 0 oklch(0% 0 0 / 6%);
+$shadow-md:
+  0 4px 6px -1px oklch(0% 0 0 / 10%),
+  0 2px 4px -1px oklch(0% 0 0 / 6%);
+$shadow-lg:
+  0 10px 15px -3px oklch(0% 0 0 / 10%),
+  0 4px 6px -2px oklch(0% 0 0 / 5%);
+$shadow-xl:
+  0 20px 25px -5px oklch(0% 0 0 / 10%),
+  0 10px 10px -5px oklch(0% 0 0 / 4%);
+$shadow-2xl: 0 25px 50px -12px oklch(0% 0 0 / 25%);
+
+/** Z-index */
+$z-dropdown: 1000;
+$z-sticky: 1020;
+$z-fixed: 1030;
+$z-modal-backdrop: 1040;
+$z-modal: 1050;
+$z-popover: 1060;
+$z-tooltip: 1070;
+$z-toast: 1080;
+
+/** Breakpoints */
+$breakpoint-xs: 0;
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+/** Breakpoints map */
+$breakpoints: (
+  'sm': 640px,
+  'md': 768px,
+  'lg': 1024px,
+  'xl': 1280px,
+  '2xl': 1536px
+);
+
+/** Container sizes */
+$container-sm: clamp(640px, 100vw - 2rem, 768px);
+$container-md: clamp(768px, 100vw - 2rem, 1024px);
+$container-lg: clamp(1024px, 100vw - 2rem, 1280px);
+$container-xl: clamp(1280px, 100vw - 2rem, 1536px);
+$container-2xl: clamp(1536px, 100vw - 2rem, 1920px);
+
+/** Transitions */
+$transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+$transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+
+/** Easing functions */
+$ease-in-quad: cubic-bezier(0.55, 0.085, 0.68, 0.53);
+$ease-out-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+$ease-in-out-quad: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+
+/** Search easing functions */
+$ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+$ease-elastic: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+$ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+/** Search variables */
+$search-height: clamp(3.5rem, 3rem + 2.5vw, 4rem);
+$search-dropdown-max-height: clamp(15rem, 12rem + 15vw, 25rem);
+$search-btn-key-color: oklch(58.6% 0.012 259.8);
+$search-btn-key-gradient: linear-gradient(
+  -225deg,
+  oklch(88.9% 0.012 259.8),
+  oklch(97.9% 0 0)
+);
+$search-btn-key-shadow:
+  inset 0 -2px 0 0 oklch(85.6% 0.034 285.6),
+  inset 0 0 1px 1px oklch(100% 0 0),
+  0 1px 2px 1px oklch(28.7% 0.097 274.55 / 40%);
+$search-btn-key-shadow-pressed:
+  inset 0 -2px 0 0 oklch(85.6% 0.034 285.6),
+  inset 0 0 1px 1px oklch(100% 0 0),
+  0 1px 2px 1px oklch(28.7% 0.097 274.55 / 40%);
+
+/** Card sizes */
+$card-width: clamp(24rem, 20rem + 20vw, 40rem);
+$card-height: clamp(24rem, 20rem + 16vw, 32rem);
+$header-height: clamp(4rem, 3.5rem + 2.5vw, 5rem);
+
+/** CSS features */
+$supports-container-queries: true;
+$supports-backdrop-filter: true;
+$supports-css-grid: true;
+$supports-flexbox: true;
+
+/** CSS features */
+$enable-hardware-acceleration: true;
+$enable-css-containment: true;
+$enable-will-change: true;
+
+/** Focus ring */
+$focus-ring-width: 2px;
+$focus-ring-offset: 2px;
+$focus-ring-color: $color-primary;
+
+/** High contrast */
+$high-contrast-border-width: 3px;
+$high-contrast-shadow: 0 2px 4px oklch(0% 0 0 / 30%);
+
+/** Print */
+$print-color-adjust: exact;
+$print-break-inside: avoid;

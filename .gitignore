@@ -1,0 +1,418 @@
+# Deps
+node_modules/
+**/node_modules/
+**/*/node_modules/
+**/node_modules/*/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Production builds
+dist/
+build/
+out/
+.next/
+*.tgz
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettiercache
+
+# TypeScript cache
+*.tsbuildinfo
+.tscache/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Environment variables
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging.local
+.env.*.local
+*.env
+aws-config.env
+config.env
+secrets.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.logs)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE - WebStorm
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Webpack
+.webpack/
+
+# Testing
+/coverage
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+
+# Performance monitoring
+lighthouse-ci-results/
+.lighthouseci/
+
+# Bundle analysis
+bundle-analyzer-report.html
+stats.json
+
+# CSS
+*.css.map
+*.scss.map
+*.sass.map
+
+# Build artifacts
+*.tgz
+*.tar.gz
+
+# Backup files
+*.backup
+*.bak
+*.tmp
+
+# Security & Secrets (comprehensive)
+.snyk
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+*.p7b
+*.p7c
+*.spc
+*.crl
+*.ssh
+*.rsa
+*.dsa
+*.ecdsa
+secrets/
+secrets.*
+secrets.json
+credentials.json
+auth.json
+auth.yaml
+auth.yml
+.secrets
+.credentials
+.auth
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+terraform.tfvars.json
+.terraform.lock.hcl
+docker-compose.override.yml
+docker-compose.secrets.yml
+.dockerignore.local
+
+# Miscellaneous
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# Local development
+.local
+local/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Certificate files (expanded)
+*.pem
+*.key
+*.crt
+*.csr
+*.ca-bundle
+*.ca-cert
+*.client-cert
+*.client-key
+
+# Lock files (keep pnpm-lock.yaml but ignore others if switching package managers)
+# pnpm-lock.yaml  # Uncomment if you want to ignore pnpm lockfile
+package-lock.json
+yarn.lock
+
+# Service worker cache
+sw-cache/
+workbox-*.js
+
+# Analytics and monitoring
+.firebase/
+.vercel/
+.sentry/
+.datadog/
+
+# API Keys and Tokens (common patterns)
+*api-key*
+*api_key*
+*apikey*
+*secret-key*
+*secret_key*
+*secretkey*
+*access-token*
+*access_token*
+*accesstoken*
+*refresh-token*
+*refresh_token*
+*refreshtoken*
+*bearer-token*
+*bearer_token*
+*bearertoken*
+*auth-token*
+*auth_token*
+*authtoken*
+*jwt-secret*
+*jwt_secret*
+*jwtsecret*
+*private-key*
+*private_key*
+*privatekey*
+*public-key*
+*public_key*
+*publickey*
+*.token
+*.secret
+*.credential
+api-keys.json
+api_keys.json
+tokens.json
+secrets.yaml
+secrets.yml
+credentials.yaml
+credentials.yml
+
+# Additional cloud provider configs
+.do/
+.heroku/
+.netlify/
+.railway/
+.render/
+
+# Backup files
+.env.backup
+.env.backup.*
+/.pnpm-store
+/.pnpm-store/*
+*/.pnpm-store
+*/.pnpm-store/*
+*/**/.pnpm-store
+*/**/.pnpm-store/*
+node_modules/.pnpm/*
+
+# IDE files
+.vscode/settings.json
+.vscode/launch.json
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.ids
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/gradle.xml
+.idea/libraries/
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/*.iml
+.idea/modules/
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+
+# Temp files could contain secrets
+*.tmp.json
+*.temp.json
+*.tmp.yaml
+*.temp.yaml
+*.tmp.yml
+*.temp.yml
+*.tmp.env
+*.temp.env
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Database dumps and backups
+*.sql
+*.dump
+*.backup
+*.bak
+*.old
+
+# Session and cache files
+.sessions/
+.cache/
+cache/
+sessions/
+*.session
+*.cache
+
+# Local configuration overrides
+local.json
+local.yaml
+local.yml
+local.env
+.local.json
+.local.yaml
+.local.yml
+.local.env
+
+# Misc. sensitive files
+*.gpg
+*.asc
+*.sig
+*.p7s
+*.pem.encrypted
+*.key.encrypted
+*password*
+*Password*
+*PASSWORD*
+*.htpasswd
+.htaccess
+.htpasswd
+wp-config.php
+config.php
+database.php
+settings.php
+local_settings.py
+secrets.py
+credentials.py
+keys.py
+tokens.py
+auth.py
+
+# Backup environment files
+.env.backup*
+.env.save
+.env.orig
+.env.old
+*.env.backup
+*.env.save
+*.env.orig
+*.env.old
+
+# Better safe than sorry...
+.vscode/settings.json
+.vscode/launch.json
+.idea/

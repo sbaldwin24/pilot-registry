@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "totalRecords": 1432,
+  "lastUpdated": "2025-08-25T05:09:52Z",
+  "endpoints": {
+    "pilots": "/api/v1/pilots.json",
+    "pilotsMinified": "/api/v1/pilots.min.json"
+  },
+  "cacheControl": "public, max-age=3600, s-maxage=86400"
+}

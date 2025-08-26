@@ -1,0 +1,27 @@
+{
+  "name": "@pilot-registry/client",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "ts-node": "^10.9.2",
+    "webpack": "^5.101.3",
+    "webpack-cli": "6.0.1",
+    "ts-loader": "^9.5.4",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/dom": "10.4.1",
+    "@types/jest": "30.0.0",
+    "jest": "30.0.5",
+    "jest-environment-jsdom": "30.0.5",
+    "ts-jest": "^29.4.1"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:ci": "jest --ci --coverage --watchAll=false"
+  }
+}
